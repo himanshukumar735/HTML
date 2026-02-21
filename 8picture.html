@@ -1,0 +1,28 @@
+<!-- *------------------------------------- -->
+<!--*  HTML PICTURE TAG  
+<!-- *---------------------------------------- -->
+
+<!--? The <picture> element in HTML is used to provide multiple sources of an image, allowing the   browser to choose the most appropriate source based on the user's device, screen size, and other factors. This is particularly useful for responsive  design and ensuring the best quality images are displayed. -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+
+  </head>
+  <body>
+    <h1>HTML PICTURE TAG</h1>
+    <picture>
+      <source srcset="./image and pictures/Himanshu.webp" type="image/webp" />
+      <source srcset="./image and pictures/Himanshu.jpg" type="image/jpg" />
+      <source srcset="./image and pictures/Himanshu.jpeg"type="image/jpeg"  />
+      <source srcset="./image and pictures/Himanshu.svg" type="image/svg" />
+      <img
+        src="./image and pictures/Himanshu.png"
+        alt="Himanshu photo"
+        height="300"
+        width="400"
+      />
+    </picture>
+  </body>
+</html>

@@ -1,0 +1,170 @@
+<!-- *------------------------------------- -->
+<!--* HTML ANCHOR TAG  
+<!-- *---------------------------------------- -->
+<!--? The <a> tag defines a hyperlink, which is used to link from one page to another. -->
+
+<!DOCTYPE html>
+
+<head>
+    <title>
+        Exploring Anchor tag
+    </title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+<body>
+    <h1>What am i learning</h1>
+    <p>
+        I am currently learning HTML from Thapa Technical.He had explained each small as well as important topic in his
+        one video of approx 5 hours. you will find the video length a luttle long, but once you will complete this. You
+        will be confident to say that, you had learned the HTML in depth.
+    </p>
+    <a href="https://www.youtube.com/watch?v=5ccq_nLHneE&t=5186s" target="_blank"
+        title="I recommend you to watch this">You can see this video to learn HTML.</a>
+
+    <a href="#Thapa_services"> go to service page </a>
+
+    <a href="./C:\Users\himan\OneDrive\Pictures\commudle pic.jpg" download> download pic</a>
+
+    <!--Copy,pasting the same-->
+
+    <p>
+        I am currently learning HTML from Thapa Technical.He had explained each small as well as important topic in his
+        one video of approx 5 hours. you will find the video length a luttle long, but once you will complete this. You
+        will be confident to say that, you had learned the HTML in depth.
+    </p>
+
+    <!--Copy,pasting the same-->
+
+    <p>
+        I am currently learning HTML from Thapa Technical.He had explained each small as well as important topic in his
+        one video of approx 5 hours. you will find the video length a luttle long, but once you will complete this. You
+        will be confident to say that, you had learned the HTML in depth.
+    </p>
+
+    <!--Copy,pasting the same-->
+
+    <p>
+        I am currently learning HTML from Thapa Technical.He had explained each small as well as important topic in his
+        one video of approx 5 hours. you will find the video length a luttle long, but once you will complete this. You
+        will be confident to say that, you had learned the HTML in depth.
+    </p>
+
+    <!--Copy,pasting the same-->
+    <p>
+        I am currently learning HTML from Thapa Technical.He had explained each small as well as important topic in his
+        one video of approx 5 hours. you will find the video length a luttle long, but once you will complete this. You
+        will be confident to say that, you had learned the HTML in depth.
+    </p>
+    <!--Copy,pasting the same-->
+
+    <p>
+        I am currently learning HTML from Thapa Technical.He had explained each small as well as important topic in his
+        one video of approx 5 hours. you will find the video length a luttle long, but once you will complete this. You
+        will be confident to say that, you had learned the HTML in depth.
+    </p>
+
+    <!--Copy,pasting the same-->
+
+    <p>
+        I am currently learning HTML from Thapa Technical.He had explained each small as well as important topic in his
+        one video of approx 5 hours. you will find the video length a luttle long, but once you will complete this. You
+        will be confident to say that, you had learned the HTML in depth.
+    </p>
+    <hr />
+    <h1 id="Thapa_services">
+        Thapa services
+    </h1>
+    <p> We Provides IT services to various companies</p>
+
+</body>
+</head>
+<hr />
+
+<!-- *------------------------------------- -->
+<!--* HTML ANCHOR TAG - ATTRIBUTES
+<!-- *---------------------------------------- -->
+
+<!-- href: Specifies the URL or destination the link points to. -->
+
+<!--? target: Specifies where the linked content will be displayed (e.g., _blank for a new window/tab). -->
+
+<!--* download: Suggests that the target will be downloaded when clicked. 
+
+rel:Describes the relationship between the current page and the linked page.  -->
+
+<!--* title:Provides additional information when hovering over the link or abbreviation. -->
+
+<!-- id: Assigns a unique identifier to the anchor for linking within the page.
+class: Assigns a class for styling or JavaScript interactions. style: Applies -->
+<!-- inline CSS styling to the anchor. 
+tabindex: Specifies the tab order when
+navigating using the keyboard. accesskey: Defines a keyboard shortcut to
+activate the link. aria-*: Attributes for accessibility purposes (e.g.,
+aria-label). -->
+
+<!-- *------------------------------------- -->
+<!--* INTERVIEW QUESTIONS: HTML ANCHOR TAG  
+<!-- *---------------------------------------- -->
+
+<!--* 1: How can you create a link within the same webpage that takes the user to a specific section or element on the page? -->
+<!-- To create a link that takes the user to a specific section or element within the
+same webpage, you can use the anchor (a) tag's href attribute along with the id attribute of the target element. -->
+
+<!--* 2: What's the difference between relative and absolute URLs in the href attribute? -->
+<!--? Relative URLs are URLs that are relative to the current page's URL.    Absolute URLs are complete URLs, including the protocol (http/https) and domain. -->
+
+<!--* 3: How does the download attribute work in the anchor tag? -->
+<!-- The download attribute suggests that the linked resource should be downloaded instead of navigated to, prompting the user to download the file. -->
+
+<!--* 4: How do you create an HTML link that opens the user's default email client with a specific email address? -->
+<!-- mailto creates an email link that opens the default email client of user-->
+
+<a href="mailto:himanshukr864@gmail.com"> Mail me</a>
+<hr />
+
+<!--* 5: How can you create a clickable link in HTML that allows users to directly initiate a phone call when clicked? -->
+<!--To create a link that enables users to initiate a phone call when clicked, you
+can use the anchor tag's href attribute with the tel: req. tel.no. here protocol.-->
+
+<a href="tel:+916204489550">Call me</a>
+<hr />
+<!-- *------------------------------------- -->
+<!--* BONUS: HTML ANCHOR TAG  
+<!-- *---------------------------------------- -->
+
+<!--* ALSO WHEN TO USE QUOTES, WHEN NOT TO  -->
+
+<!--When we use a single attribute,we can leave the use of "", example given below-->
+✅ <a href=https://notebooklm.google>favorite website</a>
+<hr />
+<!--When we hover over favourite website part, only the will look not "the mozilla homepage" as we saw in the previous example-->
+❌ <a href=https://www.mozilla.org/ title=The Mozilla homepage>favorite website</a>
+<pre>
+<!-- Writing the above code agian to fix the earlier issue-->
+ <a href="https://www.mozilla.org/" title="The Mozilla homepage" target="_blank">favorite website</a>
+</pre>
+<!-- So the best practice is Always include the attribute quotes. It avoids such problems, and results in more readable code. -->
+
+<!--* Single or double quotes?  -->
+<!--Using single quote-->
+<a href='https://www.example.com'>A link to my example.</a>
+<hr />
+<!--using double quote-->
+<a href="https://www.example.com">A link to my example.</a>
+
+<!--! mixing both the quotes at the same time is wrong -->
+<!-- ❌ <a href="https://www.example.com'>A link to my example.</a> -->
+
+<!--? However, if you use one type of quote, you can include the other type of quote inside your attribute values: -->
+
+<hr />
+<a href="https://www.example.com" title="Isn't this a fun website">
+    A link to my example.
+
+    <!-- we cant use "Isn't this fun?" as 'Isn't this fun?' as browser will
+    get confused that quote start at i and end at n of isnt not of fun,-->
+</a>

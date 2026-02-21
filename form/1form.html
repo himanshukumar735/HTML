@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        HTML form
+    </title>
+</head>
+
+<BODY>
+    <h1>HTML form</h1>
+    <form>
+        <div>
+            <!--The value of id and label should be the same-->
+
+            <label for="Username">Username</label>
+            <input type="text" id="Username" />
+        </div>
+
+        <div>
+            <!--The value of id and label should be the same-->
+            <label for="email">enter your email</label>
+            <input type="email " id="email" />
+        </div>
+
+        <div>
+            <label for="textarea">Message</label>
+            <textarea name="" id="textarea" cols="30" rows="10"></textarea>
+        </div>
+
+        <div>
+            <input type="submit" value="Submit form">
+        </div>
+    </form>
+</BODY>
+
+</html>
+
+<hr>
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>form</title>
+</head>
+
+<body>
+    <h1>HTML form</h1>
+    <form>
+        <div>
+            <label for="password">password</label>
+            <input type="password" id="password" placeholder="Enter your password">
+        </div>
+        <div>
+            <label for="number">maximum subject</label>
+            <input type="number" id="number" max="5" min="1" value="5">
+        </div>
+
+        <div>
+            <label for="gender">Gender</label>
+            <input type="radio" name="gender" value="male">Male
+            <input type="radio" name="gender" value="female">Female
+        </div>
+
+        <div>
+            <label for="Hobbies">Hobbies</label>
+            <input type="checkbox" name="Hobbies" value="badminton">badminton
+            <input type="checkbox" name="Hobbies" value="volleyball">volleyball
+        </div>
+
+        <div>
+            <label for="country">Select country</label>
+            <select name="selected_country" id="country">
+                <option value="United State of America">USA</option>
+                <option value="United Kingdom">UK</option>
+                <option value="India">India</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="country"> select a country:</label>
+            <input type="text" id="country" name="country_selected" list="countries" />
+            <datalist id="countries">
+                <option value="USA"></option>
+                <option value="Canada"></option>
+                <option value="UK"></option>
+                <option value="India"></option>
+            </datalist>
+        </div>
+
+<div>
+    <label for="file">select file</label>
+    <input type="file" name="fileupload">
+</div>
+
+<input type="submit" value="Submit now">
+<br>
+<button type="submit"> Submit it</button>
+
+    </form>
+</body>
+
+</html>
